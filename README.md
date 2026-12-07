@@ -175,6 +175,6 @@ Bibliotecas como Pandas facilitaram a manipulação dos dados, a realização de
 
 Outro ponto positivo foi a possibilidade de documentar as etapas do processo em um único notebook, permitindo executar novamente as operações e conferir os resultados sempre que necessário.
 
-O projeto foi desenvolvido por uma dupla, com participação conjunta e integral de ambos os integrantes em todas as etapas. Desde a análise inicial da base de dados até o tratamento, a exploração, a aplicação dos métodos estatísticos e a elaboração das conclusões, as atividades foram conduzidas de forma colaborativa.
+O projeto foi desenvolvido por uma dupla composta por Paulo Roberto Costa Leite Junior e Cristiano Mateus Morais Pessoa, com participação conjunta e integral de ambos os integrantes em todas as etapas. Desde a análise inicial da base de dados até o tratamento, a exploração, a aplicação dos métodos estatísticos e a elaboração das conclusões, as atividades foram conduzidas de forma colaborativa.
 
-Durante o desenvolvimento, compartilhamos ideias, discutimos possibilidades e tomamos decisões em conjunto, buscando construir cada etapa de maneira organizada e coerente. Dessa forma, não houve uma divisão rígida de tarefas por integrante, mas sim uma atuação conjunta em todo o processo, permitindo que ambos participassem ativamente da construção e compreensão do resultado final.
+Durante o desenvolvimento, compartilhamos ideias, discutimos possibilidades e tomamos decisões, buscando construir cada etapa de maneira organizada e coerente. Dessa forma, não houve uma divisão rígida de tarefas, mas sim uma atuação conjunta em todo o processo.
